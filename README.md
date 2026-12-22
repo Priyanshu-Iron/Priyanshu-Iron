@@ -34,11 +34,11 @@ I work on Newton, a platform that serves many companies from one system.
 
 ## Side projects
 
+**[EdgeCam](https://github.com/Priyanshu-Iron/EdgeCam)** merges bursts of RAW frames into cleaner photos on Android, with HDR, Night, Super Res and Astro modes. Kotlin, C++, Halide. [Download it](https://github.com/Priyanshu-Iron/EdgeCam/releases/latest)
+
 **[Exosky](https://github.com/Priyanshu-Iron/Exosky)** shows the night sky from thousands of real exoplanets. React, Three.js, NASA and Gaia data. [Open it](https://priyanshu-iron.github.io/Exosky/)
 
 **[India Metro Fuel Prices](https://github.com/Priyanshu-Iron/india-metro-fuel-price-api)** publishes daily petrol and diesel prices since 2017 as open data and an API. Python, FastAPI. [See today's prices](https://priyanshu-iron.github.io/india-metro-fuel-price-api/)
-
-**[EdgeCam](https://github.com/Priyanshu-Iron/EdgeCam)** merges bursts of RAW frames into HDR photos on Android. Kotlin, C++, Halide.
 
 **[Echoes of the Hidden](https://github.com/Priyanshu-Iron/Echoes-of-the-Hidden)** is a stealth game whose characters are played by a language model. React, PixiJS.
 
