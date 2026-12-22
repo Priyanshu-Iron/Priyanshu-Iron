@@ -7,7 +7,7 @@
 
 I build RAG systems, AI agents, document processing and computer vision at Nippon Data Systems, mostly with Python, FastAPI and LangGraph.
 
-**[Portfolio](https://priyanshu-iron.github.io/Priyanshu-Iron/)** &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/priyanshu-singh-3a6777212/) &nbsp;&nbsp; [Email](mailto:ps2894944@gmail.com)
+**[Portfolio](https://priyanshu-iron.github.io/)** &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/priyanshu-singh-3a6777212/) &nbsp;&nbsp; [Email](mailto:ps2894944@gmail.com)
 
 ## Work
 
