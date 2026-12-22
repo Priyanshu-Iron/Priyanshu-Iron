@@ -20,17 +20,31 @@ I work on Newton, a platform that serves many companies from one system.
 | ATS AI | Scores resumes against a job description and explains why | |
 | Vigil Eyes | Spots safety hazards on live camera feeds | under 20 ms per frame on GPU |
 
-## Projects
-
-**[Exosky](https://github.com/Priyanshu-Iron/Exosky)** shows the night sky from thousands of real exoplanets. React, Three.js, NASA and Gaia data. [Open it](https://priyanshu-iron.github.io/Exosky/)
-
-**[VoiceTwin](https://github.com/Priyanshu-Iron/VoiceTwin)** clones your voice in Hindi, English and Hinglish, entirely on an Android phone. Kotlin, ONNX Runtime.
-
-**[India Metro Fuel Prices](https://github.com/Priyanshu-Iron/india-metro-fuel-price-api)** publishes daily petrol and diesel prices since 2017 as open data and an API. Python, FastAPI. [See today's prices](https://priyanshu-iron.github.io/india-metro-fuel-price-api/)
+## AI and ML projects
 
 **[SaarAI](https://github.com/Priyanshu-Iron/Saar-AI)** turns meetings that mix Hindi and English into minutes, decisions and next steps. LangChain, Deepgram.
 
+**[VoiceTwin](https://github.com/Priyanshu-Iron/VoiceTwin)** clones your voice in Hindi, English and Hinglish, entirely on an Android phone. Kotlin, ONNX Runtime.
+
+**[AOTS](https://github.com/Priyanshu-Iron/Autonomous-Object-Tracking-System-AOTS)** detects objects on a webcam and keeps track of each one between frames. YOLOv8, OpenCV, Flask.
+
+**[Activity Detection](https://github.com/Priyanshu-Iron/Activity-Detection-Timeline-Analysis)** sorts activities found in emails and text into a timeline, with no training data. Transformers, Streamlit.
+
+**[Whisper Transcription](https://github.com/Priyanshu-Iron/Automated-Transcription-System)** turns a folder of audio and video into text. Python, OpenAI Whisper.
+
+## Side projects
+
+**[Exosky](https://github.com/Priyanshu-Iron/Exosky)** shows the night sky from thousands of real exoplanets. React, Three.js, NASA and Gaia data. [Open it](https://priyanshu-iron.github.io/Exosky/)
+
+**[India Metro Fuel Prices](https://github.com/Priyanshu-Iron/india-metro-fuel-price-api)** publishes daily petrol and diesel prices since 2017 as open data and an API. Python, FastAPI. [See today's prices](https://priyanshu-iron.github.io/india-metro-fuel-price-api/)
+
 **[EdgeCam](https://github.com/Priyanshu-Iron/EdgeCam)** merges bursts of RAW frames into HDR photos on Android. Kotlin, C++, Halide.
+
+**[Echoes of the Hidden](https://github.com/Priyanshu-Iron/Echoes-of-the-Hidden)** is a stealth game whose characters are played by a language model. React, PixiJS.
+
+**[No-Parity Audit Lab](https://github.com/Priyanshu-Iron/no-parity-audit)** measures how easy a service makes it to refuse or withdraw consent. JavaScript.
+
+**[4-in-a-Row](https://github.com/Priyanshu-Iron/4-in-a-row)** is a real-time multiplayer game with a Minimax opponent. Node.js, WebSockets, Kafka.
 
 ## Skills
 
